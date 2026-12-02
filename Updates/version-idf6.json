@@ -1,6 +1,6 @@
 {
   "version": "1.71.0",
-  "release_date": "2026-11-28",
-  "type": "Development",
+  "release_date": "2026-12-02",
+  "type": "Release",
   "notes": "MultiDevice FSM ESP-IDF6"
 }
