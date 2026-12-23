@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Brautomat neodpovídá. Zkontrolujte připojení.",
+  "API_BAD_INPUT": "Zkontrolujte zadané hodnoty.",
+  "API_MASTER": "Tuto funkci řídí Master.",
+  "API_MEMORY": "Nedostatek paměti. Zkuste to později.",
+  "API_INVALID": "Neplatná odpověď zařízení Brautomat.",
+  "API_FAILED": "Požadavek selhal.",
+  "API_PID_CHECK": "Hodnoty PID se mohly změnit. Znovu otevřete nastavení kotle a zkontrolujte je.",
+  "API_PID_INPUT": "Dopravní zpoždění L a rychlost ohřevu R musí být větší než 0.",
   "TOAST_AT_TIMEOUT": "AutoTune: časový limit vypršel",
   "TOAST_AT_SAMPLES": "AutoTune: málo měření",
   "TOAST_AT_RISE": "AutoTune: příliš malý nárůst teploty",

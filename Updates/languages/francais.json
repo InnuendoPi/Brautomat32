@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Brautomat ne répond pas. Vérifiez la connexion.",
+  "API_BAD_INPUT": "Vérifiez les valeurs saisies.",
+  "API_MASTER": "Le maître contrôle cette fonction.",
+  "API_MEMORY": "Mémoire insuffisante. Réessayez plus tard.",
+  "API_INVALID": "Réponse incorrecte de Brautomat.",
+  "API_FAILED": "Échec de la requête.",
+  "API_PID_CHECK": "Les valeurs PID ont peut-être changé. Rouvrez les réglages de la cuve pour les vérifier.",
+  "API_PID_INPUT": "Le temps mort L et la vitesse de montée R doivent être supérieurs à 0.",
   "TOAST_AT_TIMEOUT": "AutoTune : délai dépassé",
   "TOAST_AT_SAMPLES": "AutoTune : trop peu de mesures",
   "TOAST_AT_RISE": "AutoTune : hausse de température insuffisante",
