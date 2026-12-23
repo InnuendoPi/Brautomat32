@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Brak odpowiedzi z urządzenia Brautomat. Sprawdź połączenie.",
+  "API_BAD_INPUT": "Sprawdź wprowadzone wartości.",
+  "API_MASTER": "Tą funkcją steruje urządzenie nadrzędne.",
+  "API_MEMORY": "Za mało pamięci. Spróbuj ponownie później.",
+  "API_INVALID": "Nieprawidłowa odpowiedź z urządzenia Brautomat.",
+  "API_FAILED": "Żądanie nie powiodło się.",
+  "API_PID_CHECK": "Wartości PID mogły się zmienić. Otwórz ponownie ustawienia kotła i sprawdź je.",
+  "API_PID_INPUT": "Czas martwy L i szybkość narastania R muszą być większe od 0.",
   "TOAST_AT_TIMEOUT": "AutoTune: przekroczono czas",
   "TOAST_AT_SAMPLES": "AutoTune: za mało pomiarów",
   "TOAST_AT_RISE": "AutoTune: zbyt mały wzrost temperatury",

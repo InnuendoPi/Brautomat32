@@ -9,9 +9,10 @@ InnuMax31865 Sensor lib 0.2\
 InnuLog Debug lib serial monitor\
 InnuFramework CSS/JS bootstrap 5.3.8
 
-## Version 1.71.0
+## Version 1.71.1
 
 * Update auf ESP-IDF 6.1.1 und Arduino 4.0.0.
+* Update ESPTool 5.7.0
 * Unterstützung für MultiDevice.
 * Für den Umstieg von 1.66.x auf 1.7 mit neuem IDF6-Layout
   das [ServiceTool ab Version 2.1.0](https://github.com/InnuendoPi/ServiceTool/releases/latest)

@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Inget svar från Brautomat. Kontrollera anslutningen.",
+  "API_BAD_INPUT": "Kontrollera de angivna värdena.",
+  "API_MASTER": "Mastern styr denna funktion.",
+  "API_MEMORY": "Otillräckligt minne. Försök igen senare.",
+  "API_INVALID": "Ogiltigt svar från Brautomat.",
+  "API_FAILED": "Begäran misslyckades.",
+  "API_PID_CHECK": "PID-värdena kan ha ändrats. Öppna inställningarna för kitteln igen och kontrollera värdena.",
+  "API_PID_INPUT": "Dödtid L och stighastighet R måste vara större än 0.",
   "TOAST_AT_TIMEOUT": "AutoTune: tidsgränsen nådd",
   "TOAST_AT_SAMPLES": "AutoTune: för få mätvärden",
   "TOAST_AT_RISE": "AutoTune: för liten temperaturökning",

@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Geen antwoord van Brautomat. Controleer de verbinding.",
+  "API_BAD_INPUT": "Controleer de ingevoerde waarden.",
+  "API_MASTER": "De master bestuurt deze functie.",
+  "API_MEMORY": "Onvoldoende geheugen. Probeer het later opnieuw.",
+  "API_INVALID": "Ongeldig antwoord van Brautomat.",
+  "API_FAILED": "Verzoek mislukt.",
+  "API_PID_CHECK": "De PID-waarden zijn mogelijk gewijzigd. Open de ketelinstellingen opnieuw en controleer de waarden.",
+  "API_PID_INPUT": "De dode tijd L en de stijgsnelheid R moeten groter zijn dan 0.",
   "TOAST_AT_TIMEOUT": "AutoTune: tijdslimiet bereikt",
   "TOAST_AT_SAMPLES": "AutoTune: te weinig metingen",
   "TOAST_AT_RISE": "AutoTune: temperatuurstijging te klein",

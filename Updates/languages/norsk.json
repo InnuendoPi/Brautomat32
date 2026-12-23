@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Ingen respons fra Brautomat. Kontroller tilkoblingen.",
+  "API_BAD_INPUT": "Kontroller de angitte verdiene.",
+  "API_MASTER": "Masteren styrer denne funksjonen.",
+  "API_MEMORY": "For lite minne. Prøv igjen senere.",
+  "API_INVALID": "Ugyldig svar fra Brautomat.",
+  "API_FAILED": "Forespørselen mislyktes.",
+  "API_PID_CHECK": "PID-verdiene kan ha blitt endret. Åpne kjeleinnstillingene på nytt og kontroller verdiene.",
+  "API_PID_INPUT": "Dødtid L og stigningshastighet R må være større enn 0.",
   "TOAST_AT_TIMEOUT": "AutoTune: tidsgrense nådd",
   "TOAST_AT_SAMPLES": "AutoTune: for få målinger",
   "TOAST_AT_RISE": "AutoTune: temperaturøkning for liten",

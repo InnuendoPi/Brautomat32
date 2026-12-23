@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "Keine Antwort vom Brautomat. Verbindung prüfen.",
+  "API_BAD_INPUT": "Eingabewerte prüfen.",
+  "API_MASTER": "Der Master steuert diese Funktion.",
+  "API_MEMORY": "Zu wenig Arbeitsspeicher. Später erneut versuchen.",
+  "API_INVALID": "Ungültige Antwort vom Brautomat.",
+  "API_FAILED": "Anfrage fehlgeschlagen.",
+  "API_PID_CHECK": "Die PID-Werte wurden möglicherweise übernommen. Kesseleinstellungen erneut öffnen und prüfen.",
+  "API_PID_INPUT": "Totzeit L und Steigrate R müssen größer als 0 sein.",
   "TOAST_AT_TIMEOUT": "AutoTune: Zeitlimit erreicht",
   "TOAST_AT_SAMPLES": "AutoTune: zu wenige Messwerte",
   "TOAST_AT_RISE": "AutoTune: Temperaturanstieg zu gering",

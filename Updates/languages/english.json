@@ -1,4 +1,12 @@
 {
+  "API_CONNECTION": "No response from Brautomat. Check the connection.",
+  "API_BAD_INPUT": "Check the input values.",
+  "API_MASTER": "The master controls this function.",
+  "API_MEMORY": "Not enough memory. Try again later.",
+  "API_INVALID": "Invalid response from Brautomat.",
+  "API_FAILED": "Request failed.",
+  "API_PID_CHECK": "PID values may have changed. Reopen the kettle settings to check.",
+  "API_PID_INPUT": "Dead time L and rise rate R must be greater than zero.",
   "TOAST_AT_TIMEOUT": "AutoTune: time limit reached",
   "TOAST_AT_SAMPLES": "AutoTune: too few readings",
   "TOAST_AT_RISE": "AutoTune: temperature rise too small",
